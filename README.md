@@ -24,3 +24,7 @@ npx serve .
 ```
 
 This project only consumes a public, read-only threat-intelligence feed for visualization. It does not control or interact with any botnet.
+
+## Licence
+
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may read the code and run it privately for yourself, but you may not copy, re-host, rebrand or reuse any part of it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
